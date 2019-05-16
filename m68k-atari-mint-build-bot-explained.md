@@ -30,12 +30,17 @@ RPMint is Mark Duckworth's latest attempt to provide a complex and full featured
 
 # Goals
 
-The previous section could make you feel this is all about having a package manager, as a replacement for SpareMiNT. This is far from true, actually using the opkg (or anything) else is just a necessity we can't avoid. So what do we want to achieve here? Let's list the most annoying issues with Atari/FreeMiNT developemnt:
+The previous section could make you feel this is all about having a package manager, as a replacement for SpareMiNT. This is far from true, actually using the opkg (or anything else) is just a necessity we can't avoid. So what do we want to achieve here? Let's list the most annoying issues with Atari/FreeMiNT developemnt:
 * **Non-deterministic build environment:** you never know for sure how given software (be it a port, package or just some random tool from Linux world) was built. Was it for 68000? If for 68020-60, did the author had also other 68020-60 libraries with it? What build flags did he use? In what versions those libraries were?
 * **Source code availability/quality:** sometimes the author put it on his website, sometimes attaches it to the binary release, sometimes you have to ask him. In general, you never really know what you get. Many times it contains custom paths, references oddly named tools etc.
-* **Support for multiple targets:** most importantly, this is related to [FireBee](http://firebee.org/) builds. Many times the author don't know how to compile for this machine or he does know but is unwilling to have ColdFire libraries installed etc. Same goes for 68020-60 builds, sometimes they run faster or are smaller and yet you have to compile them by yourself.
+* **Support for multiple targets:** most importantly, this is related to [FireBee](http://firebee.org/) builds. Many times the author doesn't know how to compile for this machine or he does know but is unwilling to have ColdFire libraries installed etc. Same goes for 68020-60 builds, sometimes they run faster or are smaller and yet you have to compile them by yourself.
 * **Inability to easily update:** for instance, if a bug is discovered in mintlib or SDL, it would be super nice to have the possibility to update all applications without much hassle.
 * **Dependency tracking:** this is related to the previous paragraph, it would be helpful to be able to determine which packages have to be recompiled in case some of their prerequisites change.
+* **Prerequisites availability:** the FreeMiNT project [offers](https://freemint.github.io/#snapshots) the basic libraries to start any C/C++ development. However what about the rest? There have been numerous "software repositories" available but they all more or less suffer from the issues above:
+    * Vincent Rivière's [cross-tools](http://vincent.riviere.free.fr/soft/m68k-atari-mint/) and [archive](http://vincent.riviere.free.fr/soft/m68k-atari-mint/archives/mint/)
+    * Thorsten Otto's [cross-tools and archive](http://www.tho-otto.de/crossmint.php)
+    * Patrice Mandin's [ports](http://pmandin.atari.org)
+    * Keith Scroggins's [work](http://atarimint.blogspot.com/) and [archive](https://web.archive.org/web/20100112115937/http://www.radix.net/~atari/) (raw and richer version [here](https://web.archive.org/web/20100524152011/http://www.radix.net/~atari/mint))
 
 # Features
 
