@@ -42,5 +42,7 @@ The previous section could make you feel this is all about having a package mana
     * Patrice Mandin's [ports](http://pmandin.atari.org)
     * Keith Scroggins's [work](http://atarimint.blogspot.com/) and [archive](https://web.archive.org/web/20100112115937/http://www.radix.net/~atari/) (raw and richer version [here](https://web.archive.org/web/20100524152011/http://www.radix.net/~atari/mint))
 
+This project's aim is to solve all of the issues to some extent.
+
 # Features
 
