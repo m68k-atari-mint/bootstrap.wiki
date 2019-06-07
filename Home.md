@@ -41,7 +41,7 @@ The previous section could make you feel this is all about having a package mana
     * Thorsten Otto's [cross-tools and archive](http://www.tho-otto.de/crossmint.php)
     * Patrice Mandin's [ports](http://pmandin.atari.org)
     * Keith Scroggins's [work](http://atarimint.blogspot.com/) and [archive](https://web.archive.org/web/20100112115937/http://www.radix.net/~atari/) (raw and richer version [here](https://web.archive.org/web/20100524152011/http://www.radix.net/~atari/mint))
-* **Subtle bugs introduced by cross-compiling**: it not only suffers from all points above but also introduces another issue: `./configure` process is not always bullet-proof. So it often just guesses the right answer. Or uses the build system's value. All seems fine until the final executable is run on real hardware and then odd things can be observed.
+* **Subtle bugs introduced by cross-compiling:** cross-compiling not only suffers from all points above but also introduces another issue: `./configure` process is not always bullet-proof. So it often just guesses the right answer. Or uses the build system's value. All seems fine until the final executable is run on real hardware and then odd things can be observed.
 
 This project's aim is to solve all of the issues to some extent.
 
