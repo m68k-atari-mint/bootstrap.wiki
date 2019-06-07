@@ -24,7 +24,7 @@ Gentoo was Alan Hourihane's ambitious project. He took a different approach, he 
 
 Many FreeMiNT patches however hadn't been ever published so most of the binary content we still have available for download/use comes without any source code.
 
-# RPMint
+## RPMint
 
 RPMint is Mark Duckworth's latest attempt to provide a complex and full featured build farm. More or less based on SpareMiNT's roots. You can read about his progress [here](https://www.atari-source.org). I'm sure this will take a while until we see the light of day so until then -- we'll do our best with our humble opkg.
 
@@ -41,6 +41,7 @@ The previous section could make you feel this is all about having a package mana
     * Thorsten Otto's [cross-tools and archive](http://www.tho-otto.de/crossmint.php)
     * Patrice Mandin's [ports](http://pmandin.atari.org)
     * Keith Scroggins's [work](http://atarimint.blogspot.com/) and [archive](https://web.archive.org/web/20100112115937/http://www.radix.net/~atari/) (raw and richer version [here](https://web.archive.org/web/20100524152011/http://www.radix.net/~atari/mint))
+* **Subtle bugs introduced by cross-compiling**: it not only suffers from all points above but also introduces another issue: `./configure` process is not always bullet-proof. So it often just guesses the right answer. Or uses the build system's value. All seems fine until the final executable is run on real hardware and then odd things can be observed.
 
 This project's aim is to solve all of the issues to some extent.
 
